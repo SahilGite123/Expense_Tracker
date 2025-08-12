@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862863353482",
+    "project_id": "expensync-a76f6",
+    "storage_bucket": "expensync-a76f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862863353482:android:befd834ff5f1cbc60aaf73",
+        "android_client_info": {
+          "package_name": "com.example.expensyns"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQd5fB42stP3dO_pnuQmQlLs5EaxNCEgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
